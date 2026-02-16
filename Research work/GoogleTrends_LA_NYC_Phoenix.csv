@@ -1,0 +1,1513 @@
+Date,City,Search term,Target Term search volume,"Comparison term (""calculate"") search volume",Post
+2025-05-23,Los Angeles,DuckDuckGo,31,72,0
+2025-05-24,Los Angeles,DuckDuckGo,30,49,0
+2025-05-25,Los Angeles,DuckDuckGo,34,54,0
+2025-05-26,Los Angeles,DuckDuckGo,30,53,0
+2025-05-27,Los Angeles,DuckDuckGo,30,91,0
+2025-05-28,Los Angeles,DuckDuckGo,27,100,0
+2025-05-29,Los Angeles,DuckDuckGo,28,90,0
+2025-05-30,Los Angeles,DuckDuckGo,26,91,0
+2025-05-31,Los Angeles,DuckDuckGo,26,53,0
+2025-06-01,Los Angeles,DuckDuckGo,30,57,0
+2025-06-02,Los Angeles,DuckDuckGo,30,96,0
+2025-06-03,Los Angeles,DuckDuckGo,24,87,0
+2025-06-04,Los Angeles,DuckDuckGo,30,92,0
+2025-06-05,Los Angeles,DuckDuckGo,25,90,0
+2025-06-06,Los Angeles,DuckDuckGo,32,91,1
+2025-06-07,Los Angeles,DuckDuckGo,29,69,1
+2025-06-08,Los Angeles,DuckDuckGo,25,65,1
+2025-06-09,Los Angeles,DuckDuckGo,27,82,1
+2025-06-10,Los Angeles,DuckDuckGo,25,81,1
+2025-06-11,Los Angeles,DuckDuckGo,29,82,1
+2025-06-12,Los Angeles,DuckDuckGo,24,73,1
+2025-06-13,Los Angeles,DuckDuckGo,32,70,1
+2025-06-14,Los Angeles,DuckDuckGo,27,48,1
+2025-06-15,Los Angeles,DuckDuckGo,29,41,1
+2025-06-16,Los Angeles,DuckDuckGo,28,75,1
+2025-06-17,Los Angeles,DuckDuckGo,26,71,1
+2025-06-18,Los Angeles,DuckDuckGo,29,75,1
+2025-06-19,Los Angeles,DuckDuckGo,27,67,1
+2025-05-23,Los Angeles,Incognito,11,72,0
+2025-05-24,Los Angeles,Incognito,12,49,0
+2025-05-25,Los Angeles,Incognito,6,54,0
+2025-05-26,Los Angeles,Incognito,10,53,0
+2025-05-27,Los Angeles,Incognito,8,91,0
+2025-05-28,Los Angeles,Incognito,0,100,0
+2025-05-29,Los Angeles,Incognito,5,90,0
+2025-05-30,Los Angeles,Incognito,7,91,0
+2025-05-31,Los Angeles,Incognito,8,53,0
+2025-06-01,Los Angeles,Incognito,10,57,0
+2025-06-02,Los Angeles,Incognito,0,96,0
+2025-06-03,Los Angeles,Incognito,9,87,0
+2025-06-04,Los Angeles,Incognito,7,92,0
+2025-06-05,Los Angeles,Incognito,13,90,0
+2025-06-06,Los Angeles,Incognito,9,91,1
+2025-06-07,Los Angeles,Incognito,11,69,1
+2025-06-08,Los Angeles,Incognito,12,65,1
+2025-06-09,Los Angeles,Incognito,8,82,1
+2025-06-10,Los Angeles,Incognito,12,81,1
+2025-06-11,Los Angeles,Incognito,6,82,1
+2025-06-12,Los Angeles,Incognito,11,73,1
+2025-06-13,Los Angeles,Incognito,10,70,1
+2025-06-14,Los Angeles,Incognito,8,48,1
+2025-06-15,Los Angeles,Incognito,13,41,1
+2025-06-16,Los Angeles,Incognito,12,75,1
+2025-06-17,Los Angeles,Incognito,10,71,1
+2025-06-18,Los Angeles,Incognito,9,75,1
+2025-06-19,Los Angeles,Incognito,10,67,1
+2025-05-23,Los Angeles,LastPass,0,72,0
+2025-05-24,Los Angeles,LastPass,0,49,0
+2025-05-25,Los Angeles,LastPass,0,54,0
+2025-05-26,Los Angeles,LastPass,0,53,0
+2025-05-27,Los Angeles,LastPass,0,91,0
+2025-05-28,Los Angeles,LastPass,0,100,0
+2025-05-29,Los Angeles,LastPass,0,90,0
+2025-05-30,Los Angeles,LastPass,0,91,0
+2025-05-31,Los Angeles,LastPass,0,53,0
+2025-06-01,Los Angeles,LastPass,0,57,0
+2025-06-02,Los Angeles,LastPass,0,96,0
+2025-06-03,Los Angeles,LastPass,0,87,0
+2025-06-04,Los Angeles,LastPass,0,92,0
+2025-06-05,Los Angeles,LastPass,0,90,0
+2025-06-06,Los Angeles,LastPass,0,91,1
+2025-06-07,Los Angeles,LastPass,0,69,1
+2025-06-08,Los Angeles,LastPass,0,65,1
+2025-06-09,Los Angeles,LastPass,0,82,1
+2025-06-10,Los Angeles,LastPass,0,81,1
+2025-06-11,Los Angeles,LastPass,0,82,1
+2025-06-12,Los Angeles,LastPass,0,73,1
+2025-06-13,Los Angeles,LastPass,0,70,1
+2025-06-14,Los Angeles,LastPass,0,48,1
+2025-06-15,Los Angeles,LastPass,0,41,1
+2025-06-16,Los Angeles,LastPass,0,75,1
+2025-06-17,Los Angeles,LastPass,0,71,1
+2025-06-18,Los Angeles,LastPass,6,75,1
+2025-06-19,Los Angeles,LastPass,0,67,1
+2025-05-23,Los Angeles,Protect,64,72,0
+2025-05-24,Los Angeles,Protect,48,49,0
+2025-05-25,Los Angeles,Protect,47,54,0
+2025-05-26,Los Angeles,Protect,48,53,0
+2025-05-27,Los Angeles,Protect,67,91,0
+2025-05-28,Los Angeles,Protect,70,100,0
+2025-05-29,Los Angeles,Protect,63,90,0
+2025-05-30,Los Angeles,Protect,67,91,0
+2025-05-31,Los Angeles,Protect,54,53,0
+2025-06-01,Los Angeles,Protect,47,57,0
+2025-06-02,Los Angeles,Protect,61,96,0
+2025-06-03,Los Angeles,Protect,65,87,0
+2025-06-04,Los Angeles,Protect,64,92,0
+2025-06-05,Los Angeles,Protect,50,90,0
+2025-06-06,Los Angeles,Protect,61,91,1
+2025-06-07,Los Angeles,Protect,56,69,1
+2025-06-08,Los Angeles,Protect,68,65,1
+2025-06-09,Los Angeles,Protect,63,82,1
+2025-06-10,Los Angeles,Protect,68,81,1
+2025-06-11,Los Angeles,Protect,65,82,1
+2025-06-12,Los Angeles,Protect,57,73,1
+2025-06-13,Los Angeles,Protect,59,70,1
+2025-06-14,Los Angeles,Protect,59,48,1
+2025-06-15,Los Angeles,Protect,46,41,1
+2025-06-16,Los Angeles,Protect,54,75,1
+2025-06-17,Los Angeles,Protect,54,71,1
+2025-06-18,Los Angeles,Protect,58,75,1
+2025-06-19,Los Angeles,Protect,58,67,1
+2025-05-23,Los Angeles,Secure,41,72,0
+2025-05-24,Los Angeles,Secure,40,49,0
+2025-05-25,Los Angeles,Secure,35,54,0
+2025-05-26,Los Angeles,Secure,37,53,0
+2025-05-27,Los Angeles,Secure,47,91,0
+2025-05-28,Los Angeles,Secure,46,100,0
+2025-05-29,Los Angeles,Secure,43,90,0
+2025-05-30,Los Angeles,Secure,47,91,0
+2025-05-31,Los Angeles,Secure,32,53,0
+2025-06-01,Los Angeles,Secure,32,57,0
+2025-06-02,Los Angeles,Secure,42,96,0
+2025-06-03,Los Angeles,Secure,47,87,0
+2025-06-04,Los Angeles,Secure,44,92,0
+2025-06-05,Los Angeles,Secure,46,90,0
+2025-06-06,Los Angeles,Secure,44,91,1
+2025-06-07,Los Angeles,Secure,37,69,1
+2025-06-08,Los Angeles,Secure,40,65,1
+2025-06-09,Los Angeles,Secure,41,82,1
+2025-06-10,Los Angeles,Secure,52,81,1
+2025-06-11,Los Angeles,Secure,46,82,1
+2025-06-12,Los Angeles,Secure,44,73,1
+2025-06-13,Los Angeles,Secure,48,70,1
+2025-06-14,Los Angeles,Secure,36,48,1
+2025-06-15,Los Angeles,Secure,30,41,1
+2025-06-16,Los Angeles,Secure,42,75,1
+2025-06-17,Los Angeles,Secure,47,71,1
+2025-06-18,Los Angeles,Secure,50,75,1
+2025-06-19,Los Angeles,Secure,50,67,1
+2025-05-23,Los Angeles,Signal,69,72,0
+2025-05-24,Los Angeles,Signal,59,49,0
+2025-05-25,Los Angeles,Signal,60,54,0
+2025-05-26,Los Angeles,Signal,62,53,0
+2025-05-27,Los Angeles,Signal,67,91,0
+2025-05-28,Los Angeles,Signal,75,100,0
+2025-05-29,Los Angeles,Signal,66,90,0
+2025-05-30,Los Angeles,Signal,85,91,0
+2025-05-31,Los Angeles,Signal,60,53,0
+2025-06-01,Los Angeles,Signal,60,57,0
+2025-06-02,Los Angeles,Signal,81,96,0
+2025-06-03,Los Angeles,Signal,89,87,0
+2025-06-04,Los Angeles,Signal,70,92,0
+2025-06-05,Los Angeles,Signal,84,90,0
+2025-06-06,Los Angeles,Signal,76,91,1
+2025-06-07,Los Angeles,Signal,64,69,1
+2025-06-08,Los Angeles,Signal,56,65,1
+2025-06-09,Los Angeles,Signal,84,82,1
+2025-06-10,Los Angeles,Signal,79,81,1
+2025-06-11,Los Angeles,Signal,78,82,1
+2025-06-12,Los Angeles,Signal,75,73,1
+2025-06-13,Los Angeles,Signal,80,70,1
+2025-06-14,Los Angeles,Signal,71,48,1
+2025-06-15,Los Angeles,Signal,63,41,1
+2025-06-16,Los Angeles,Signal,76,75,1
+2025-06-17,Los Angeles,Signal,78,71,1
+2025-06-18,Los Angeles,Signal,84,75,1
+2025-06-19,Los Angeles,Signal,75,67,1
+2025-05-23,Los Angeles,delete,85,38,0
+2025-05-24,Los Angeles,delete,76,26,0
+2025-05-25,Los Angeles,delete,76,29,0
+2025-05-26,Los Angeles,delete,81,28,0
+2025-05-27,Los Angeles,delete,85,48,0
+2025-05-28,Los Angeles,delete,86,53,0
+2025-05-29,Los Angeles,delete,93,47,0
+2025-05-30,Los Angeles,delete,85,48,0
+2025-05-31,Los Angeles,delete,78,28,0
+2025-06-01,Los Angeles,delete,77,30,0
+2025-06-02,Los Angeles,delete,89,51,0
+2025-06-03,Los Angeles,delete,91,46,0
+2025-06-04,Los Angeles,delete,100,49,0
+2025-06-05,Los Angeles,delete,90,47,0
+2025-06-06,Los Angeles,delete,87,48,1
+2025-06-07,Los Angeles,delete,84,36,1
+2025-06-08,Los Angeles,delete,87,34,1
+2025-06-09,Los Angeles,delete,85,43,1
+2025-06-10,Los Angeles,delete,91,42,1
+2025-06-11,Los Angeles,delete,94,43,1
+2025-06-12,Los Angeles,delete,100,38,1
+2025-06-13,Los Angeles,delete,91,37,1
+2025-06-14,Los Angeles,delete,86,25,1
+2025-06-15,Los Angeles,delete,87,21,1
+2025-06-16,Los Angeles,delete,99,39,1
+2025-06-17,Los Angeles,delete,94,37,1
+2025-06-18,Los Angeles,delete,92,40,1
+2025-06-19,Los Angeles,delete,91,35,1
+2025-05-23,Los Angeles,delete Facebook,5,72,0
+2025-05-24,Los Angeles,delete Facebook,8,49,0
+2025-05-25,Los Angeles,delete Facebook,11,54,0
+2025-05-26,Los Angeles,delete Facebook,0,53,0
+2025-05-27,Los Angeles,delete Facebook,0,91,0
+2025-05-28,Los Angeles,delete Facebook,6,100,0
+2025-05-29,Los Angeles,delete Facebook,0,90,0
+2025-05-30,Los Angeles,delete Facebook,6,91,0
+2025-05-31,Los Angeles,delete Facebook,0,53,0
+2025-06-01,Los Angeles,delete Facebook,7,57,0
+2025-06-02,Los Angeles,delete Facebook,9,96,0
+2025-06-03,Los Angeles,delete Facebook,0,87,0
+2025-06-04,Los Angeles,delete Facebook,0,92,0
+2025-06-05,Los Angeles,delete Facebook,7,90,0
+2025-06-06,Los Angeles,delete Facebook,0,91,1
+2025-06-07,Los Angeles,delete Facebook,0,69,1
+2025-06-08,Los Angeles,delete Facebook,0,65,1
+2025-06-09,Los Angeles,delete Facebook,0,82,1
+2025-06-10,Los Angeles,delete Facebook,8,81,1
+2025-06-11,Los Angeles,delete Facebook,8,82,1
+2025-06-12,Los Angeles,delete Facebook,6,73,1
+2025-06-13,Los Angeles,delete Facebook,0,70,1
+2025-06-14,Los Angeles,delete Facebook,7,48,1
+2025-06-15,Los Angeles,delete Facebook,0,41,1
+2025-06-16,Los Angeles,delete Facebook,7,75,1
+2025-06-17,Los Angeles,delete Facebook,7,71,1
+2025-06-18,Los Angeles,delete Facebook,0,75,1
+2025-06-19,Los Angeles,delete Facebook,0,67,1
+2025-05-23,Los Angeles,delete Instagram,8,72,0
+2025-05-24,Los Angeles,delete Instagram,6,49,0
+2025-05-25,Los Angeles,delete Instagram,12,54,0
+2025-05-26,Los Angeles,delete Instagram,11,53,0
+2025-05-27,Los Angeles,delete Instagram,8,91,0
+2025-05-28,Los Angeles,delete Instagram,10,100,0
+2025-05-29,Los Angeles,delete Instagram,0,90,0
+2025-05-30,Los Angeles,delete Instagram,8,91,0
+2025-05-31,Los Angeles,delete Instagram,7,53,0
+2025-06-01,Los Angeles,delete Instagram,8,57,0
+2025-06-02,Los Angeles,delete Instagram,13,96,0
+2025-06-03,Los Angeles,delete Instagram,9,87,0
+2025-06-04,Los Angeles,delete Instagram,8,92,0
+2025-06-05,Los Angeles,delete Instagram,10,90,0
+2025-06-06,Los Angeles,delete Instagram,10,91,1
+2025-06-07,Los Angeles,delete Instagram,9,69,1
+2025-06-08,Los Angeles,delete Instagram,16,65,1
+2025-06-09,Los Angeles,delete Instagram,8,82,1
+2025-06-10,Los Angeles,delete Instagram,10,81,1
+2025-06-11,Los Angeles,delete Instagram,10,82,1
+2025-06-12,Los Angeles,delete Instagram,7,73,1
+2025-06-13,Los Angeles,delete Instagram,8,70,1
+2025-06-14,Los Angeles,delete Instagram,9,48,1
+2025-06-15,Los Angeles,delete Instagram,19,41,1
+2025-06-16,Los Angeles,delete Instagram,12,75,1
+2025-06-17,Los Angeles,delete Instagram,8,71,1
+2025-06-18,Los Angeles,delete Instagram,0,75,1
+2025-06-19,Los Angeles,delete Instagram,8,67,1
+2025-05-23,Los Angeles,delete account,23,72,0
+2025-05-24,Los Angeles,delete account,23,49,0
+2025-05-25,Los Angeles,delete account,35,54,0
+2025-05-26,Los Angeles,delete account,29,53,0
+2025-05-27,Los Angeles,delete account,30,91,0
+2025-05-28,Los Angeles,delete account,25,100,0
+2025-05-29,Los Angeles,delete account,25,90,0
+2025-05-30,Los Angeles,delete account,25,91,0
+2025-05-31,Los Angeles,delete account,29,53,0
+2025-06-01,Los Angeles,delete account,32,57,0
+2025-06-02,Los Angeles,delete account,30,96,0
+2025-06-03,Los Angeles,delete account,26,87,0
+2025-06-04,Los Angeles,delete account,23,92,0
+2025-06-05,Los Angeles,delete account,30,90,0
+2025-06-06,Los Angeles,delete account,28,91,1
+2025-06-07,Los Angeles,delete account,20,69,1
+2025-06-08,Los Angeles,delete account,31,65,1
+2025-06-09,Los Angeles,delete account,26,82,1
+2025-06-10,Los Angeles,delete account,32,81,1
+2025-06-11,Los Angeles,delete account,31,82,1
+2025-06-12,Los Angeles,delete account,29,73,1
+2025-06-13,Los Angeles,delete account,29,70,1
+2025-06-14,Los Angeles,delete account,29,48,1
+2025-06-15,Los Angeles,delete account,32,41,1
+2025-06-16,Los Angeles,delete account,34,75,1
+2025-06-17,Los Angeles,delete account,32,71,1
+2025-06-18,Los Angeles,delete account,32,75,1
+2025-06-19,Los Angeles,delete account,37,67,1
+2025-05-23,Los Angeles,delete app,7,72,0
+2025-05-24,Los Angeles,delete app,10,49,0
+2025-05-25,Los Angeles,delete app,10,54,0
+2025-05-26,Los Angeles,delete app,8,53,0
+2025-05-27,Los Angeles,delete app,7,91,0
+2025-05-28,Los Angeles,delete app,12,100,0
+2025-05-29,Los Angeles,delete app,8,90,0
+2025-05-30,Los Angeles,delete app,9,91,0
+2025-05-31,Los Angeles,delete app,9,53,0
+2025-06-01,Los Angeles,delete app,9,57,0
+2025-06-02,Los Angeles,delete app,9,96,0
+2025-06-03,Los Angeles,delete app,11,87,0
+2025-06-04,Los Angeles,delete app,8,92,0
+2025-06-05,Los Angeles,delete app,6,90,0
+2025-06-06,Los Angeles,delete app,0,91,1
+2025-06-07,Los Angeles,delete app,7,69,1
+2025-06-08,Los Angeles,delete app,8,65,1
+2025-06-09,Los Angeles,delete app,9,82,1
+2025-06-10,Los Angeles,delete app,13,81,1
+2025-06-11,Los Angeles,delete app,9,82,1
+2025-06-12,Los Angeles,delete app,12,73,1
+2025-06-13,Los Angeles,delete app,8,70,1
+2025-06-14,Los Angeles,delete app,12,48,1
+2025-06-15,Los Angeles,delete app,11,41,1
+2025-06-16,Los Angeles,delete app,11,75,1
+2025-06-17,Los Angeles,delete app,9,71,1
+2025-06-18,Los Angeles,delete app,10,75,1
+2025-06-19,Los Angeles,delete app,9,67,1
+2025-05-23,Los Angeles,delete instagram account,6,72,0
+2025-05-24,Los Angeles,delete instagram account,0,49,0
+2025-05-25,Los Angeles,delete instagram account,10,54,0
+2025-05-26,Los Angeles,delete instagram account,0,53,0
+2025-05-27,Los Angeles,delete instagram account,7,91,0
+2025-05-28,Los Angeles,delete instagram account,7,100,0
+2025-05-29,Los Angeles,delete instagram account,7,90,0
+2025-05-30,Los Angeles,delete instagram account,8,91,0
+2025-05-31,Los Angeles,delete instagram account,0,53,0
+2025-06-01,Los Angeles,delete instagram account,0,57,0
+2025-06-02,Los Angeles,delete instagram account,8,96,0
+2025-06-03,Los Angeles,delete instagram account,0,87,0
+2025-06-04,Los Angeles,delete instagram account,0,92,0
+2025-06-05,Los Angeles,delete instagram account,6,90,0
+2025-06-06,Los Angeles,delete instagram account,0,91,1
+2025-06-07,Los Angeles,delete instagram account,0,69,1
+2025-06-08,Los Angeles,delete instagram account,8,65,1
+2025-06-09,Los Angeles,delete instagram account,0,82,1
+2025-06-10,Los Angeles,delete instagram account,6,81,1
+2025-06-11,Los Angeles,delete instagram account,9,82,1
+2025-06-12,Los Angeles,delete instagram account,0,73,1
+2025-06-13,Los Angeles,delete instagram account,0,70,1
+2025-06-14,Los Angeles,delete instagram account,0,48,1
+2025-06-15,Los Angeles,delete instagram account,9,41,1
+2025-06-16,Los Angeles,delete instagram account,7,75,1
+2025-06-17,Los Angeles,delete instagram account,7,71,1
+2025-06-18,Los Angeles,delete instagram account,0,75,1
+2025-06-19,Los Angeles,delete instagram account,0,67,1
+2025-05-23,Los Angeles,delete messages,0,72,0
+2025-05-24,Los Angeles,delete messages,0,49,0
+2025-05-25,Los Angeles,delete messages,0,54,0
+2025-05-26,Los Angeles,delete messages,8,53,0
+2025-05-27,Los Angeles,delete messages,7,91,0
+2025-05-28,Los Angeles,delete messages,7,100,0
+2025-05-29,Los Angeles,delete messages,6,90,0
+2025-05-30,Los Angeles,delete messages,0,91,0
+2025-05-31,Los Angeles,delete messages,6,53,0
+2025-06-01,Los Angeles,delete messages,6,57,0
+2025-06-02,Los Angeles,delete messages,0,96,0
+2025-06-03,Los Angeles,delete messages,11,87,0
+2025-06-04,Los Angeles,delete messages,11,92,0
+2025-06-05,Los Angeles,delete messages,7,90,0
+2025-06-06,Los Angeles,delete messages,0,91,1
+2025-06-07,Los Angeles,delete messages,7,69,1
+2025-06-08,Los Angeles,delete messages,9,65,1
+2025-06-09,Los Angeles,delete messages,7,82,1
+2025-06-10,Los Angeles,delete messages,0,81,1
+2025-06-11,Los Angeles,delete messages,0,82,1
+2025-06-12,Los Angeles,delete messages,5,73,1
+2025-06-13,Los Angeles,delete messages,8,70,1
+2025-06-14,Los Angeles,delete messages,9,48,1
+2025-06-15,Los Angeles,delete messages,9,41,1
+2025-06-16,Los Angeles,delete messages,6,75,1
+2025-06-17,Los Angeles,delete messages,9,71,1
+2025-06-18,Los Angeles,delete messages,0,75,1
+2025-06-19,Los Angeles,delete messages,0,67,1
+2025-05-23,Los Angeles,erase,16,72,0
+2025-05-24,Los Angeles,erase,10,49,0
+2025-05-25,Los Angeles,erase,14,54,0
+2025-05-26,Los Angeles,erase,18,53,0
+2025-05-27,Los Angeles,erase,19,91,0
+2025-05-28,Los Angeles,erase,17,100,0
+2025-05-29,Los Angeles,erase,19,90,0
+2025-05-30,Los Angeles,erase,21,91,0
+2025-05-31,Los Angeles,erase,22,53,0
+2025-06-01,Los Angeles,erase,10,57,0
+2025-06-02,Los Angeles,erase,13,96,0
+2025-06-03,Los Angeles,erase,15,87,0
+2025-06-04,Los Angeles,erase,17,92,0
+2025-06-05,Los Angeles,erase,14,90,0
+2025-06-06,Los Angeles,erase,16,91,1
+2025-06-07,Los Angeles,erase,17,69,1
+2025-06-08,Los Angeles,erase,20,65,1
+2025-06-09,Los Angeles,erase,14,82,1
+2025-06-10,Los Angeles,erase,16,81,1
+2025-06-11,Los Angeles,erase,15,82,1
+2025-06-12,Los Angeles,erase,23,73,1
+2025-06-13,Los Angeles,erase,20,70,1
+2025-06-14,Los Angeles,erase,15,48,1
+2025-06-15,Los Angeles,erase,16,41,1
+2025-06-16,Los Angeles,erase,15,75,1
+2025-06-17,Los Angeles,erase,19,71,1
+2025-06-18,Los Angeles,erase,19,75,1
+2025-06-19,Los Angeles,erase,16,67,1
+2025-05-23,Los Angeles,privacy,32,72,0
+2025-05-24,Los Angeles,privacy,33,49,0
+2025-05-25,Los Angeles,privacy,32,54,0
+2025-05-26,Los Angeles,privacy,40,53,0
+2025-05-27,Los Angeles,privacy,41,91,0
+2025-05-28,Los Angeles,privacy,38,100,0
+2025-05-29,Los Angeles,privacy,40,90,0
+2025-05-30,Los Angeles,privacy,44,91,0
+2025-05-31,Los Angeles,privacy,39,53,0
+2025-06-01,Los Angeles,privacy,36,57,0
+2025-06-02,Los Angeles,privacy,40,96,0
+2025-06-03,Los Angeles,privacy,39,87,0
+2025-06-04,Los Angeles,privacy,37,92,0
+2025-06-05,Los Angeles,privacy,42,90,0
+2025-06-06,Los Angeles,privacy,45,91,1
+2025-06-07,Los Angeles,privacy,42,69,1
+2025-06-08,Los Angeles,privacy,38,65,1
+2025-06-09,Los Angeles,privacy,43,82,1
+2025-06-10,Los Angeles,privacy,40,81,1
+2025-06-11,Los Angeles,privacy,40,82,1
+2025-06-12,Los Angeles,privacy,52,73,1
+2025-06-13,Los Angeles,privacy,36,70,1
+2025-06-14,Los Angeles,privacy,35,48,1
+2025-06-15,Los Angeles,privacy,31,41,1
+2025-06-16,Los Angeles,privacy,49,75,1
+2025-06-17,Los Angeles,privacy,51,71,1
+2025-06-18,Los Angeles,privacy,45,75,1
+2025-06-19,Los Angeles,privacy,51,67,1
+2025-05-23,Los Angeles,remove account,6,72,0
+2025-05-24,Los Angeles,remove account,7,49,0
+2025-05-25,Los Angeles,remove account,7,54,0
+2025-05-26,Los Angeles,remove account,7,53,0
+2025-05-27,Los Angeles,remove account,7,91,0
+2025-05-28,Los Angeles,remove account,10,100,0
+2025-05-29,Los Angeles,remove account,10,90,0
+2025-05-30,Los Angeles,remove account,10,91,0
+2025-05-31,Los Angeles,remove account,10,53,0
+2025-06-01,Los Angeles,remove account,14,57,0
+2025-06-02,Los Angeles,remove account,6,96,0
+2025-06-03,Los Angeles,remove account,8,87,0
+2025-06-04,Los Angeles,remove account,9,92,0
+2025-06-05,Los Angeles,remove account,0,90,0
+2025-06-06,Los Angeles,remove account,10,91,1
+2025-06-07,Los Angeles,remove account,12,69,1
+2025-06-08,Los Angeles,remove account,12,65,1
+2025-06-09,Los Angeles,remove account,11,82,1
+2025-06-10,Los Angeles,remove account,7,81,1
+2025-06-11,Los Angeles,remove account,9,82,1
+2025-06-12,Los Angeles,remove account,8,73,1
+2025-06-13,Los Angeles,remove account,12,70,1
+2025-06-14,Los Angeles,remove account,11,48,1
+2025-06-15,Los Angeles,remove account,12,41,1
+2025-06-16,Los Angeles,remove account,9,75,1
+2025-06-17,Los Angeles,remove account,6,71,1
+2025-06-18,Los Angeles,remove account,7,75,1
+2025-06-19,Los Angeles,remove account,10,67,1
+2025-05-23,Los Angeles,security,79,16,0
+2025-05-24,Los Angeles,security,60,11,0
+2025-05-25,Los Angeles,security,59,12,0
+2025-05-26,Los Angeles,security,62,12,0
+2025-05-27,Los Angeles,security,80,20,0
+2025-05-28,Los Angeles,security,91,22,0
+2025-05-29,Los Angeles,security,86,20,0
+2025-05-30,Los Angeles,security,85,20,0
+2025-05-31,Los Angeles,security,60,12,0
+2025-06-01,Los Angeles,security,53,13,0
+2025-06-02,Los Angeles,security,83,21,0
+2025-06-03,Los Angeles,security,90,19,0
+2025-06-04,Los Angeles,security,81,21,0
+2025-06-05,Los Angeles,security,91,20,0
+2025-06-06,Los Angeles,security,82,20,1
+2025-06-07,Los Angeles,security,71,15,1
+2025-06-08,Los Angeles,security,66,14,1
+2025-06-09,Los Angeles,security,95,18,1
+2025-06-10,Los Angeles,security,91,18,1
+2025-06-11,Los Angeles,security,92,18,1
+2025-06-12,Los Angeles,security,100,16,1
+2025-06-13,Los Angeles,security,90,16,1
+2025-06-14,Los Angeles,security,67,11,1
+2025-06-15,Los Angeles,security,63,9,1
+2025-06-16,Los Angeles,security,96,17,1
+2025-06-17,Los Angeles,security,96,16,1
+2025-06-18,Los Angeles,security,96,17,1
+2025-06-19,Los Angeles,security,88,15,1
+2025-05-23,Los Angeles,vpn,47,72,0
+2025-05-24,Los Angeles,vpn,45,49,0
+2025-05-25,Los Angeles,vpn,48,54,0
+2025-05-26,Los Angeles,vpn,56,53,0
+2025-05-27,Los Angeles,vpn,51,91,0
+2025-05-28,Los Angeles,vpn,50,100,0
+2025-05-29,Los Angeles,vpn,42,90,0
+2025-05-30,Los Angeles,vpn,54,91,0
+2025-05-31,Los Angeles,vpn,52,53,0
+2025-06-01,Los Angeles,vpn,54,57,0
+2025-06-02,Los Angeles,vpn,51,96,0
+2025-06-03,Los Angeles,vpn,52,87,0
+2025-06-04,Los Angeles,vpn,57,92,0
+2025-06-05,Los Angeles,vpn,63,90,0
+2025-06-06,Los Angeles,vpn,51,91,1
+2025-06-07,Los Angeles,vpn,53,69,1
+2025-06-08,Los Angeles,vpn,62,65,1
+2025-06-09,Los Angeles,vpn,64,82,1
+2025-06-10,Los Angeles,vpn,62,81,1
+2025-06-11,Los Angeles,vpn,57,82,1
+2025-06-12,Los Angeles,vpn,56,73,1
+2025-06-13,Los Angeles,vpn,59,70,1
+2025-06-14,Los Angeles,vpn,45,48,1
+2025-06-15,Los Angeles,vpn,51,41,1
+2025-06-16,Los Angeles,vpn,57,75,1
+2025-06-17,Los Angeles,vpn,65,71,1
+2025-06-18,Los Angeles,vpn,59,75,1
+2025-06-19,Los Angeles,vpn,72,67,1
+2025-05-23,New York City,DuckDuckGo,24,73,0
+2025-05-24,New York City,DuckDuckGo,14,68,0
+2025-05-25,New York City,DuckDuckGo,20,60,0
+2025-05-26,New York City,DuckDuckGo,23,59,0
+2025-05-27,New York City,DuckDuckGo,19,88,0
+2025-05-28,New York City,DuckDuckGo,20,89,0
+2025-05-29,New York City,DuckDuckGo,20,86,0
+2025-05-30,New York City,DuckDuckGo,20,84,0
+2025-05-31,New York City,DuckDuckGo,14,73,0
+2025-06-01,New York City,DuckDuckGo,16,68,0
+2025-06-02,New York City,DuckDuckGo,18,96,0
+2025-06-03,New York City,DuckDuckGo,18,89,0
+2025-06-04,New York City,DuckDuckGo,23,92,0
+2025-06-05,New York City,DuckDuckGo,20,94,0
+2025-06-06,New York City,DuckDuckGo,19,82,1
+2025-06-07,New York City,DuckDuckGo,19,73,1
+2025-06-08,New York City,DuckDuckGo,22,60,1
+2025-06-09,New York City,DuckDuckGo,21,92,1
+2025-06-10,New York City,DuckDuckGo,20,100,1
+2025-06-11,New York City,DuckDuckGo,23,94,1
+2025-06-12,New York City,DuckDuckGo,22,97,1
+2025-06-13,New York City,DuckDuckGo,20,74,1
+2025-06-14,New York City,DuckDuckGo,20,76,1
+2025-06-15,New York City,DuckDuckGo,22,51,1
+2025-06-16,New York City,DuckDuckGo,16,90,1
+2025-06-17,New York City,DuckDuckGo,17,85,1
+2025-06-18,New York City,DuckDuckGo,17,87,1
+2025-06-19,New York City,DuckDuckGo,19,70,1
+2025-05-23,New York City,Incognito,7,73,0
+2025-05-24,New York City,Incognito,11,68,0
+2025-05-25,New York City,Incognito,8,60,0
+2025-05-26,New York City,Incognito,7,59,0
+2025-05-27,New York City,Incognito,13,88,0
+2025-05-28,New York City,Incognito,8,89,0
+2025-05-29,New York City,Incognito,8,86,0
+2025-05-30,New York City,Incognito,8,84,0
+2025-05-31,New York City,Incognito,6,73,0
+2025-06-01,New York City,Incognito,6,68,0
+2025-06-02,New York City,Incognito,6,96,0
+2025-06-03,New York City,Incognito,9,89,0
+2025-06-04,New York City,Incognito,13,92,0
+2025-06-05,New York City,Incognito,10,94,0
+2025-06-06,New York City,Incognito,6,82,1
+2025-06-07,New York City,Incognito,11,73,1
+2025-06-08,New York City,Incognito,8,60,1
+2025-06-09,New York City,Incognito,10,92,1
+2025-06-10,New York City,Incognito,10,100,1
+2025-06-11,New York City,Incognito,7,94,1
+2025-06-12,New York City,Incognito,15,97,1
+2025-06-13,New York City,Incognito,9,74,1
+2025-06-14,New York City,Incognito,7,76,1
+2025-06-15,New York City,Incognito,7,51,1
+2025-06-16,New York City,Incognito,9,90,1
+2025-06-17,New York City,Incognito,10,85,1
+2025-06-18,New York City,Incognito,9,87,1
+2025-06-19,New York City,Incognito,6,70,1
+2025-05-23,New York City,LastPass,0,73,0
+2025-05-24,New York City,LastPass,0,68,0
+2025-05-25,New York City,LastPass,0,60,0
+2025-05-26,New York City,LastPass,0,59,0
+2025-05-27,New York City,LastPass,0,88,0
+2025-05-28,New York City,LastPass,0,89,0
+2025-05-29,New York City,LastPass,0,86,0
+2025-05-30,New York City,LastPass,0,84,0
+2025-05-31,New York City,LastPass,0,73,0
+2025-06-01,New York City,LastPass,0,68,0
+2025-06-02,New York City,LastPass,0,96,0
+2025-06-03,New York City,LastPass,0,89,0
+2025-06-04,New York City,LastPass,0,92,0
+2025-06-05,New York City,LastPass,0,94,0
+2025-06-06,New York City,LastPass,0,82,1
+2025-06-07,New York City,LastPass,0,73,1
+2025-06-08,New York City,LastPass,0,60,1
+2025-06-09,New York City,LastPass,0,92,1
+2025-06-10,New York City,LastPass,0,100,1
+2025-06-11,New York City,LastPass,6,94,1
+2025-06-12,New York City,LastPass,0,97,1
+2025-06-13,New York City,LastPass,5,74,1
+2025-06-14,New York City,LastPass,0,76,1
+2025-06-15,New York City,LastPass,0,51,1
+2025-06-16,New York City,LastPass,4,90,1
+2025-06-17,New York City,LastPass,0,85,1
+2025-06-18,New York City,LastPass,0,87,1
+2025-06-19,New York City,LastPass,4,70,1
+2025-05-23,New York City,Protect,54,73,0
+2025-05-24,New York City,Protect,50,68,0
+2025-05-25,New York City,Protect,41,60,0
+2025-05-26,New York City,Protect,48,59,0
+2025-05-27,New York City,Protect,59,88,0
+2025-05-28,New York City,Protect,52,89,0
+2025-05-29,New York City,Protect,69,86,0
+2025-05-30,New York City,Protect,57,84,0
+2025-05-31,New York City,Protect,53,73,0
+2025-06-01,New York City,Protect,45,68,0
+2025-06-02,New York City,Protect,52,96,0
+2025-06-03,New York City,Protect,65,89,0
+2025-06-04,New York City,Protect,68,92,0
+2025-06-05,New York City,Protect,67,94,0
+2025-06-06,New York City,Protect,66,82,1
+2025-06-07,New York City,Protect,51,73,1
+2025-06-08,New York City,Protect,58,60,1
+2025-06-09,New York City,Protect,74,92,1
+2025-06-10,New York City,Protect,68,100,1
+2025-06-11,New York City,Protect,63,94,1
+2025-06-12,New York City,Protect,72,97,1
+2025-06-13,New York City,Protect,54,74,1
+2025-06-14,New York City,Protect,57,76,1
+2025-06-15,New York City,Protect,49,51,1
+2025-06-16,New York City,Protect,61,90,1
+2025-06-17,New York City,Protect,49,85,1
+2025-06-18,New York City,Protect,56,87,1
+2025-06-19,New York City,Protect,56,70,1
+2025-05-23,New York City,Secure,53,73,0
+2025-05-24,New York City,Secure,70,68,0
+2025-05-25,New York City,Secure,39,60,0
+2025-05-26,New York City,Secure,34,59,0
+2025-05-27,New York City,Secure,46,88,0
+2025-05-28,New York City,Secure,52,89,0
+2025-05-29,New York City,Secure,45,86,0
+2025-05-30,New York City,Secure,39,84,0
+2025-05-31,New York City,Secure,65,73,0
+2025-06-01,New York City,Secure,40,68,0
+2025-06-02,New York City,Secure,59,96,0
+2025-06-03,New York City,Secure,53,89,0
+2025-06-04,New York City,Secure,60,92,0
+2025-06-05,New York City,Secure,47,94,0
+2025-06-06,New York City,Secure,40,82,1
+2025-06-07,New York City,Secure,72,73,1
+2025-06-08,New York City,Secure,39,60,1
+2025-06-09,New York City,Secure,46,92,1
+2025-06-10,New York City,Secure,68,100,1
+2025-06-11,New York City,Secure,51,94,1
+2025-06-12,New York City,Secure,50,97,1
+2025-06-13,New York City,Secure,44,74,1
+2025-06-14,New York City,Secure,72,76,1
+2025-06-15,New York City,Secure,37,51,1
+2025-06-16,New York City,Secure,57,90,1
+2025-06-17,New York City,Secure,54,85,1
+2025-06-18,New York City,Secure,63,87,1
+2025-06-19,New York City,Secure,47,70,1
+2025-05-23,New York City,Signal,53,73,0
+2025-05-24,New York City,Signal,47,68,0
+2025-05-25,New York City,Signal,46,60,0
+2025-05-26,New York City,Signal,44,59,0
+2025-05-27,New York City,Signal,56,88,0
+2025-05-28,New York City,Signal,50,89,0
+2025-05-29,New York City,Signal,49,86,0
+2025-05-30,New York City,Signal,52,84,0
+2025-05-31,New York City,Signal,51,73,0
+2025-06-01,New York City,Signal,49,68,0
+2025-06-02,New York City,Signal,47,96,0
+2025-06-03,New York City,Signal,49,89,0
+2025-06-04,New York City,Signal,56,92,0
+2025-06-05,New York City,Signal,49,94,0
+2025-06-06,New York City,Signal,54,82,1
+2025-06-07,New York City,Signal,48,73,1
+2025-06-08,New York City,Signal,55,60,1
+2025-06-09,New York City,Signal,51,92,1
+2025-06-10,New York City,Signal,51,100,1
+2025-06-11,New York City,Signal,61,94,1
+2025-06-12,New York City,Signal,57,97,1
+2025-06-13,New York City,Signal,58,74,1
+2025-06-14,New York City,Signal,43,76,1
+2025-06-15,New York City,Signal,46,51,1
+2025-06-16,New York City,Signal,52,90,1
+2025-06-17,New York City,Signal,56,85,1
+2025-06-18,New York City,Signal,51,87,1
+2025-06-19,New York City,Signal,56,70,1
+2025-05-23,New York City,delete,94,42,0
+2025-05-24,New York City,delete,87,40,0
+2025-05-25,New York City,delete,81,35,0
+2025-05-26,New York City,delete,88,34,0
+2025-05-27,New York City,delete,96,51,0
+2025-05-28,New York City,delete,99,51,0
+2025-05-29,New York City,delete,99,50,0
+2025-05-30,New York City,delete,100,48,0
+2025-05-31,New York City,delete,83,42,0
+2025-06-01,New York City,delete,74,40,0
+2025-06-02,New York City,delete,81,56,0
+2025-06-03,New York City,delete,93,52,0
+2025-06-04,New York City,delete,92,52,0
+2025-06-05,New York City,delete,97,55,0
+2025-06-06,New York City,delete,85,47,1
+2025-06-07,New York City,delete,86,42,1
+2025-06-08,New York City,delete,95,35,1
+2025-06-09,New York City,delete,98,54,1
+2025-06-10,New York City,delete,99,58,1
+2025-06-11,New York City,delete,100,54,1
+2025-06-12,New York City,delete,96,56,1
+2025-06-13,New York City,delete,94,43,1
+2025-06-14,New York City,delete,78,44,1
+2025-06-15,New York City,delete,78,30,1
+2025-06-16,New York City,delete,90,52,1
+2025-06-17,New York City,delete,92,49,1
+2025-06-18,New York City,delete,93,50,1
+2025-06-19,New York City,delete,99,41,1
+2025-05-23,New York City,delete Facebook,7,73,0
+2025-05-24,New York City,delete Facebook,0,68,0
+2025-05-25,New York City,delete Facebook,6,60,0
+2025-05-26,New York City,delete Facebook,9,59,0
+2025-05-27,New York City,delete Facebook,5,88,0
+2025-05-28,New York City,delete Facebook,0,89,0
+2025-05-29,New York City,delete Facebook,6,86,0
+2025-05-30,New York City,delete Facebook,0,84,0
+2025-05-31,New York City,delete Facebook,6,73,0
+2025-06-01,New York City,delete Facebook,8,68,0
+2025-06-02,New York City,delete Facebook,4,96,0
+2025-06-03,New York City,delete Facebook,9,89,0
+2025-06-04,New York City,delete Facebook,7,92,0
+2025-06-05,New York City,delete Facebook,0,94,0
+2025-06-06,New York City,delete Facebook,4,82,1
+2025-06-07,New York City,delete Facebook,6,73,1
+2025-06-08,New York City,delete Facebook,0,60,1
+2025-06-09,New York City,delete Facebook,0,92,1
+2025-06-10,New York City,delete Facebook,5,100,1
+2025-06-11,New York City,delete Facebook,8,94,1
+2025-06-12,New York City,delete Facebook,0,97,1
+2025-06-13,New York City,delete Facebook,0,74,1
+2025-06-14,New York City,delete Facebook,6,76,1
+2025-06-15,New York City,delete Facebook,6,51,1
+2025-06-16,New York City,delete Facebook,4,90,1
+2025-06-17,New York City,delete Facebook,4,85,1
+2025-06-18,New York City,delete Facebook,0,87,1
+2025-06-19,New York City,delete Facebook,4,70,1
+2025-05-23,New York City,delete Instagram,0,73,0
+2025-05-24,New York City,delete Instagram,9,68,0
+2025-05-25,New York City,delete Instagram,9,60,0
+2025-05-26,New York City,delete Instagram,5,59,0
+2025-05-27,New York City,delete Instagram,7,88,0
+2025-05-28,New York City,delete Instagram,8,89,0
+2025-05-29,New York City,delete Instagram,8,86,0
+2025-05-30,New York City,delete Instagram,7,84,0
+2025-05-31,New York City,delete Instagram,7,73,0
+2025-06-01,New York City,delete Instagram,8,68,0
+2025-06-02,New York City,delete Instagram,8,96,0
+2025-06-03,New York City,delete Instagram,6,89,0
+2025-06-04,New York City,delete Instagram,6,92,0
+2025-06-05,New York City,delete Instagram,8,94,0
+2025-06-06,New York City,delete Instagram,9,82,1
+2025-06-07,New York City,delete Instagram,9,73,1
+2025-06-08,New York City,delete Instagram,6,60,1
+2025-06-09,New York City,delete Instagram,7,92,1
+2025-06-10,New York City,delete Instagram,7,100,1
+2025-06-11,New York City,delete Instagram,7,94,1
+2025-06-12,New York City,delete Instagram,8,97,1
+2025-06-13,New York City,delete Instagram,10,74,1
+2025-06-14,New York City,delete Instagram,5,76,1
+2025-06-15,New York City,delete Instagram,8,51,1
+2025-06-16,New York City,delete Instagram,7,90,1
+2025-06-17,New York City,delete Instagram,7,85,1
+2025-06-18,New York City,delete Instagram,8,87,1
+2025-06-19,New York City,delete Instagram,5,70,1
+2025-05-23,New York City,delete account,23,73,0
+2025-05-24,New York City,delete account,26,68,0
+2025-05-25,New York City,delete account,25,60,0
+2025-05-26,New York City,delete account,27,59,0
+2025-05-27,New York City,delete account,27,88,0
+2025-05-28,New York City,delete account,27,89,0
+2025-05-29,New York City,delete account,27,86,0
+2025-05-30,New York City,delete account,26,84,0
+2025-05-31,New York City,delete account,20,73,0
+2025-06-01,New York City,delete account,23,68,0
+2025-06-02,New York City,delete account,23,96,0
+2025-06-03,New York City,delete account,25,89,0
+2025-06-04,New York City,delete account,24,92,0
+2025-06-05,New York City,delete account,26,94,0
+2025-06-06,New York City,delete account,22,82,1
+2025-06-07,New York City,delete account,25,73,1
+2025-06-08,New York City,delete account,25,60,1
+2025-06-09,New York City,delete account,27,92,1
+2025-06-10,New York City,delete account,23,100,1
+2025-06-11,New York City,delete account,26,94,1
+2025-06-12,New York City,delete account,24,97,1
+2025-06-13,New York City,delete account,28,74,1
+2025-06-14,New York City,delete account,29,76,1
+2025-06-15,New York City,delete account,33,51,1
+2025-06-16,New York City,delete account,26,90,1
+2025-06-17,New York City,delete account,22,85,1
+2025-06-18,New York City,delete account,24,87,1
+2025-06-19,New York City,delete account,26,70,1
+2025-05-23,New York City,delete app,7,73,0
+2025-05-24,New York City,delete app,8,68,0
+2025-05-25,New York City,delete app,13,60,0
+2025-05-26,New York City,delete app,7,59,0
+2025-05-27,New York City,delete app,7,88,0
+2025-05-28,New York City,delete app,7,89,0
+2025-05-29,New York City,delete app,7,86,0
+2025-05-30,New York City,delete app,9,84,0
+2025-05-31,New York City,delete app,8,73,0
+2025-06-01,New York City,delete app,7,68,0
+2025-06-02,New York City,delete app,8,96,0
+2025-06-03,New York City,delete app,6,89,0
+2025-06-04,New York City,delete app,6,92,0
+2025-06-05,New York City,delete app,9,94,0
+2025-06-06,New York City,delete app,9,82,1
+2025-06-07,New York City,delete app,9,73,1
+2025-06-08,New York City,delete app,6,60,1
+2025-06-09,New York City,delete app,9,92,1
+2025-06-10,New York City,delete app,9,100,1
+2025-06-11,New York City,delete app,7,94,1
+2025-06-12,New York City,delete app,7,97,1
+2025-06-13,New York City,delete app,8,74,1
+2025-06-14,New York City,delete app,5,76,1
+2025-06-15,New York City,delete app,10,51,1
+2025-06-16,New York City,delete app,8,90,1
+2025-06-17,New York City,delete app,8,85,1
+2025-06-18,New York City,delete app,9,87,1
+2025-06-19,New York City,delete app,9,70,1
+2025-05-23,New York City,delete instagram account,0,73,0
+2025-05-24,New York City,delete instagram account,0,68,0
+2025-05-25,New York City,delete instagram account,6,60,0
+2025-05-26,New York City,delete instagram account,0,59,0
+2025-05-27,New York City,delete instagram account,7,88,0
+2025-05-28,New York City,delete instagram account,0,89,0
+2025-05-29,New York City,delete instagram account,0,86,0
+2025-05-30,New York City,delete instagram account,0,84,0
+2025-05-31,New York City,delete instagram account,0,73,0
+2025-06-01,New York City,delete instagram account,0,68,0
+2025-06-02,New York City,delete instagram account,5,96,0
+2025-06-03,New York City,delete instagram account,0,89,0
+2025-06-04,New York City,delete instagram account,5,92,0
+2025-06-05,New York City,delete instagram account,5,94,0
+2025-06-06,New York City,delete instagram account,0,82,1
+2025-06-07,New York City,delete instagram account,5,73,1
+2025-06-08,New York City,delete instagram account,0,60,1
+2025-06-09,New York City,delete instagram account,0,92,1
+2025-06-10,New York City,delete instagram account,5,100,1
+2025-06-11,New York City,delete instagram account,0,94,1
+2025-06-12,New York City,delete instagram account,0,97,1
+2025-06-13,New York City,delete instagram account,0,74,1
+2025-06-14,New York City,delete instagram account,0,76,1
+2025-06-15,New York City,delete instagram account,6,51,1
+2025-06-16,New York City,delete instagram account,0,90,1
+2025-06-17,New York City,delete instagram account,0,85,1
+2025-06-18,New York City,delete instagram account,0,87,1
+2025-06-19,New York City,delete instagram account,0,70,1
+2025-05-23,New York City,delete messages,5,73,0
+2025-05-24,New York City,delete messages,0,68,0
+2025-05-25,New York City,delete messages,8,60,0
+2025-05-26,New York City,delete messages,0,59,0
+2025-05-27,New York City,delete messages,6,88,0
+2025-05-28,New York City,delete messages,5,89,0
+2025-05-29,New York City,delete messages,6,86,0
+2025-05-30,New York City,delete messages,6,84,0
+2025-05-31,New York City,delete messages,6,73,0
+2025-06-01,New York City,delete messages,7,68,0
+2025-06-02,New York City,delete messages,7,96,0
+2025-06-03,New York City,delete messages,7,89,0
+2025-06-04,New York City,delete messages,0,92,0
+2025-06-05,New York City,delete messages,6,94,0
+2025-06-06,New York City,delete messages,7,82,1
+2025-06-07,New York City,delete messages,4,73,1
+2025-06-08,New York City,delete messages,7,60,1
+2025-06-09,New York City,delete messages,7,92,1
+2025-06-10,New York City,delete messages,5,100,1
+2025-06-11,New York City,delete messages,6,94,1
+2025-06-12,New York City,delete messages,5,97,1
+2025-06-13,New York City,delete messages,0,74,1
+2025-06-14,New York City,delete messages,6,76,1
+2025-06-15,New York City,delete messages,0,51,1
+2025-06-16,New York City,delete messages,5,90,1
+2025-06-17,New York City,delete messages,7,85,1
+2025-06-18,New York City,delete messages,5,87,1
+2025-06-19,New York City,delete messages,6,70,1
+2025-05-23,New York City,erase,16,73,0
+2025-05-24,New York City,erase,19,68,0
+2025-05-25,New York City,erase,18,60,0
+2025-05-26,New York City,erase,19,59,0
+2025-05-27,New York City,erase,14,88,0
+2025-05-28,New York City,erase,20,89,0
+2025-05-29,New York City,erase,18,86,0
+2025-05-30,New York City,erase,18,84,0
+2025-05-31,New York City,erase,21,73,0
+2025-06-01,New York City,erase,21,68,0
+2025-06-02,New York City,erase,24,96,0
+2025-06-03,New York City,erase,21,89,0
+2025-06-04,New York City,erase,15,92,0
+2025-06-05,New York City,erase,16,94,0
+2025-06-06,New York City,erase,17,82,1
+2025-06-07,New York City,erase,18,73,1
+2025-06-08,New York City,erase,22,60,1
+2025-06-09,New York City,erase,18,92,1
+2025-06-10,New York City,erase,18,100,1
+2025-06-11,New York City,erase,18,94,1
+2025-06-12,New York City,erase,20,97,1
+2025-06-13,New York City,erase,13,74,1
+2025-06-14,New York City,erase,20,76,1
+2025-06-15,New York City,erase,15,51,1
+2025-06-16,New York City,erase,17,90,1
+2025-06-17,New York City,erase,19,85,1
+2025-06-18,New York City,erase,19,87,1
+2025-06-19,New York City,erase,15,70,1
+2025-05-23,New York City,privacy,38,73,0
+2025-05-24,New York City,privacy,48,68,0
+2025-05-25,New York City,privacy,42,60,0
+2025-05-26,New York City,privacy,39,59,0
+2025-05-27,New York City,privacy,46,88,0
+2025-05-28,New York City,privacy,44,89,0
+2025-05-29,New York City,privacy,46,86,0
+2025-05-30,New York City,privacy,49,84,0
+2025-05-31,New York City,privacy,52,73,0
+2025-06-01,New York City,privacy,38,68,0
+2025-06-02,New York City,privacy,50,96,0
+2025-06-03,New York City,privacy,40,89,0
+2025-06-04,New York City,privacy,48,92,0
+2025-06-05,New York City,privacy,50,94,0
+2025-06-06,New York City,privacy,52,82,1
+2025-06-07,New York City,privacy,55,73,1
+2025-06-08,New York City,privacy,47,60,1
+2025-06-09,New York City,privacy,50,92,1
+2025-06-10,New York City,privacy,54,100,1
+2025-06-11,New York City,privacy,58,94,1
+2025-06-12,New York City,privacy,53,97,1
+2025-06-13,New York City,privacy,55,74,1
+2025-06-14,New York City,privacy,48,76,1
+2025-06-15,New York City,privacy,32,51,1
+2025-06-16,New York City,privacy,51,90,1
+2025-06-17,New York City,privacy,48,85,1
+2025-06-18,New York City,privacy,59,87,1
+2025-06-19,New York City,privacy,56,70,1
+2025-05-23,New York City,remove account,6,73,0
+2025-05-24,New York City,remove account,6,68,0
+2025-05-25,New York City,remove account,10,60,0
+2025-05-26,New York City,remove account,8,59,0
+2025-05-27,New York City,remove account,8,88,0
+2025-05-28,New York City,remove account,8,89,0
+2025-05-29,New York City,remove account,8,86,0
+2025-05-30,New York City,remove account,5,84,0
+2025-05-31,New York City,remove account,6,73,0
+2025-06-01,New York City,remove account,8,68,0
+2025-06-02,New York City,remove account,9,96,0
+2025-06-03,New York City,remove account,6,89,0
+2025-06-04,New York City,remove account,7,92,0
+2025-06-05,New York City,remove account,8,94,0
+2025-06-06,New York City,remove account,9,82,1
+2025-06-07,New York City,remove account,5,73,1
+2025-06-08,New York City,remove account,8,60,1
+2025-06-09,New York City,remove account,10,92,1
+2025-06-10,New York City,remove account,8,100,1
+2025-06-11,New York City,remove account,11,94,1
+2025-06-12,New York City,remove account,5,97,1
+2025-06-13,New York City,remove account,8,74,1
+2025-06-14,New York City,remove account,5,76,1
+2025-06-15,New York City,remove account,8,51,1
+2025-06-16,New York City,remove account,11,90,1
+2025-06-17,New York City,remove account,7,85,1
+2025-06-18,New York City,remove account,11,87,1
+2025-06-19,New York City,remove account,8,70,1
+2025-05-23,New York City,security,68,12,0
+2025-05-24,New York City,security,87,11,0
+2025-05-25,New York City,security,58,10,0
+2025-05-26,New York City,security,55,10,0
+2025-05-27,New York City,security,74,14,0
+2025-05-28,New York City,security,71,15,0
+2025-05-29,New York City,security,75,14,0
+2025-05-30,New York City,security,69,14,0
+2025-05-31,New York City,security,84,12,0
+2025-06-01,New York City,security,60,11,0
+2025-06-02,New York City,security,90,16,0
+2025-06-03,New York City,security,78,15,0
+2025-06-04,New York City,security,78,15,0
+2025-06-05,New York City,security,76,15,0
+2025-06-06,New York City,security,72,13,1
+2025-06-07,New York City,security,88,12,1
+2025-06-08,New York City,security,57,10,1
+2025-06-09,New York City,security,86,15,1
+2025-06-10,New York City,security,100,16,1
+2025-06-11,New York City,security,77,15,1
+2025-06-12,New York City,security,78,16,1
+2025-06-13,New York City,security,81,12,1
+2025-06-14,New York City,security,88,12,1
+2025-06-15,New York City,security,59,8,1
+2025-06-16,New York City,security,85,15,1
+2025-06-17,New York City,security,85,14,1
+2025-06-18,New York City,security,90,14,1
+2025-06-19,New York City,security,76,11,1
+2025-05-23,New York City,vpn,58,73,0
+2025-05-24,New York City,vpn,54,68,0
+2025-05-25,New York City,vpn,60,60,0
+2025-05-26,New York City,vpn,52,59,0
+2025-05-27,New York City,vpn,57,88,0
+2025-05-28,New York City,vpn,45,89,0
+2025-05-29,New York City,vpn,56,86,0
+2025-05-30,New York City,vpn,50,84,0
+2025-05-31,New York City,vpn,63,73,0
+2025-06-01,New York City,vpn,52,68,0
+2025-06-02,New York City,vpn,51,96,0
+2025-06-03,New York City,vpn,51,89,0
+2025-06-04,New York City,vpn,56,92,0
+2025-06-05,New York City,vpn,68,94,0
+2025-06-06,New York City,vpn,50,82,1
+2025-06-07,New York City,vpn,64,73,1
+2025-06-08,New York City,vpn,53,60,1
+2025-06-09,New York City,vpn,55,92,1
+2025-06-10,New York City,vpn,65,100,1
+2025-06-11,New York City,vpn,53,94,1
+2025-06-12,New York City,vpn,64,97,1
+2025-06-13,New York City,vpn,60,74,1
+2025-06-14,New York City,vpn,61,76,1
+2025-06-15,New York City,vpn,56,51,1
+2025-06-16,New York City,vpn,62,90,1
+2025-06-17,New York City,vpn,59,85,1
+2025-06-18,New York City,vpn,52,87,1
+2025-06-19,New York City,vpn,61,70,1
+2025-05-23,Phoenix,DuckDuckGo,33,71,0
+2025-05-24,Phoenix,DuckDuckGo,30,54,0
+2025-05-25,Phoenix,DuckDuckGo,27,44,0
+2025-05-26,Phoenix,DuckDuckGo,26,44,0
+2025-05-27,Phoenix,DuckDuckGo,0,71,0
+2025-05-28,Phoenix,DuckDuckGo,19,80,0
+2025-05-29,Phoenix,DuckDuckGo,38,76,0
+2025-05-30,Phoenix,DuckDuckGo,30,71,0
+2025-05-31,Phoenix,DuckDuckGo,0,60,0
+2025-06-01,Phoenix,DuckDuckGo,22,57,0
+2025-06-02,Phoenix,DuckDuckGo,30,61,0
+2025-06-03,Phoenix,DuckDuckGo,23,93,0
+2025-06-04,Phoenix,DuckDuckGo,28,78,0
+2025-06-05,Phoenix,DuckDuckGo,38,67,0
+2025-06-06,Phoenix,DuckDuckGo,25,88,1
+2025-06-07,Phoenix,DuckDuckGo,34,33,1
+2025-06-08,Phoenix,DuckDuckGo,25,55,1
+2025-06-09,Phoenix,DuckDuckGo,20,84,1
+2025-06-10,Phoenix,DuckDuckGo,0,66,1
+2025-06-11,Phoenix,DuckDuckGo,21,100,1
+2025-06-12,Phoenix,DuckDuckGo,29,83,1
+2025-06-13,Phoenix,DuckDuckGo,34,59,1
+2025-06-14,Phoenix,DuckDuckGo,0,38,1
+2025-06-15,Phoenix,DuckDuckGo,23,35,1
+2025-06-16,Phoenix,DuckDuckGo,18,62,1
+2025-06-17,Phoenix,DuckDuckGo,19,53,1
+2025-06-18,Phoenix,DuckDuckGo,20,93,1
+2025-06-19,Phoenix,DuckDuckGo,20,49,1
+2025-05-23,Phoenix,Incognito,0,71,0
+2025-05-24,Phoenix,Incognito,0,54,0
+2025-05-25,Phoenix,Incognito,0,44,0
+2025-05-26,Phoenix,Incognito,0,44,0
+2025-05-27,Phoenix,Incognito,0,71,0
+2025-05-28,Phoenix,Incognito,0,80,0
+2025-05-29,Phoenix,Incognito,0,76,0
+2025-05-30,Phoenix,Incognito,0,71,0
+2025-05-31,Phoenix,Incognito,0,60,0
+2025-06-01,Phoenix,Incognito,0,57,0
+2025-06-02,Phoenix,Incognito,0,61,0
+2025-06-03,Phoenix,Incognito,0,93,0
+2025-06-04,Phoenix,Incognito,0,78,0
+2025-06-05,Phoenix,Incognito,0,67,0
+2025-06-06,Phoenix,Incognito,0,88,1
+2025-06-07,Phoenix,Incognito,0,33,1
+2025-06-08,Phoenix,Incognito,0,55,1
+2025-06-09,Phoenix,Incognito,0,84,1
+2025-06-10,Phoenix,Incognito,0,66,1
+2025-06-11,Phoenix,Incognito,0,100,1
+2025-06-12,Phoenix,Incognito,0,83,1
+2025-06-13,Phoenix,Incognito,0,59,1
+2025-06-14,Phoenix,Incognito,0,38,1
+2025-06-15,Phoenix,Incognito,0,35,1
+2025-06-16,Phoenix,Incognito,0,62,1
+2025-06-17,Phoenix,Incognito,0,53,1
+2025-06-18,Phoenix,Incognito,0,93,1
+2025-06-19,Phoenix,Incognito,0,49,1
+2025-05-23,Phoenix,LastPass,0,71,0
+2025-05-24,Phoenix,LastPass,0,54,0
+2025-05-25,Phoenix,LastPass,0,44,0
+2025-05-26,Phoenix,LastPass,0,44,0
+2025-05-27,Phoenix,LastPass,0,71,0
+2025-05-28,Phoenix,LastPass,0,80,0
+2025-05-29,Phoenix,LastPass,0,76,0
+2025-05-30,Phoenix,LastPass,0,71,0
+2025-05-31,Phoenix,LastPass,0,60,0
+2025-06-01,Phoenix,LastPass,0,57,0
+2025-06-02,Phoenix,LastPass,0,61,0
+2025-06-03,Phoenix,LastPass,0,93,0
+2025-06-04,Phoenix,LastPass,0,78,0
+2025-06-05,Phoenix,LastPass,0,67,0
+2025-06-06,Phoenix,LastPass,0,88,1
+2025-06-07,Phoenix,LastPass,0,33,1
+2025-06-08,Phoenix,LastPass,0,55,1
+2025-06-09,Phoenix,LastPass,18,84,1
+2025-06-10,Phoenix,LastPass,0,66,1
+2025-06-11,Phoenix,LastPass,0,100,1
+2025-06-12,Phoenix,LastPass,0,83,1
+2025-06-13,Phoenix,LastPass,0,59,1
+2025-06-14,Phoenix,LastPass,0,38,1
+2025-06-15,Phoenix,LastPass,0,35,1
+2025-06-16,Phoenix,LastPass,0,62,1
+2025-06-17,Phoenix,LastPass,0,53,1
+2025-06-18,Phoenix,LastPass,0,93,1
+2025-06-19,Phoenix,LastPass,0,49,1
+2025-05-23,Phoenix,Protect,53,71,0
+2025-05-24,Phoenix,Protect,44,54,0
+2025-05-25,Phoenix,Protect,48,44,0
+2025-05-26,Phoenix,Protect,49,44,0
+2025-05-27,Phoenix,Protect,59,71,0
+2025-05-28,Phoenix,Protect,59,80,0
+2025-05-29,Phoenix,Protect,67,76,0
+2025-05-30,Phoenix,Protect,43,71,0
+2025-05-31,Phoenix,Protect,61,60,0
+2025-06-01,Phoenix,Protect,56,57,0
+2025-06-02,Phoenix,Protect,51,61,0
+2025-06-03,Phoenix,Protect,53,93,0
+2025-06-04,Phoenix,Protect,52,78,0
+2025-06-05,Phoenix,Protect,56,67,0
+2025-06-06,Phoenix,Protect,51,88,1
+2025-06-07,Phoenix,Protect,64,33,1
+2025-06-08,Phoenix,Protect,50,55,1
+2025-06-09,Phoenix,Protect,68,84,1
+2025-06-10,Phoenix,Protect,53,66,1
+2025-06-11,Phoenix,Protect,70,100,1
+2025-06-12,Phoenix,Protect,58,83,1
+2025-06-13,Phoenix,Protect,58,59,1
+2025-06-14,Phoenix,Protect,61,38,1
+2025-06-15,Phoenix,Protect,51,35,1
+2025-06-16,Phoenix,Protect,59,62,1
+2025-06-17,Phoenix,Protect,48,53,1
+2025-06-18,Phoenix,Protect,58,93,1
+2025-06-19,Phoenix,Protect,46,49,1
+2025-05-23,Phoenix,Secure,51,71,0
+2025-05-24,Phoenix,Secure,39,54,0
+2025-05-25,Phoenix,Secure,32,44,0
+2025-05-26,Phoenix,Secure,34,44,0
+2025-05-27,Phoenix,Secure,43,71,0
+2025-05-28,Phoenix,Secure,52,80,0
+2025-05-29,Phoenix,Secure,55,76,0
+2025-05-30,Phoenix,Secure,47,71,0
+2025-05-31,Phoenix,Secure,37,60,0
+2025-06-01,Phoenix,Secure,47,57,0
+2025-06-02,Phoenix,Secure,38,61,0
+2025-06-03,Phoenix,Secure,53,93,0
+2025-06-04,Phoenix,Secure,35,78,0
+2025-06-05,Phoenix,Secure,70,67,0
+2025-06-06,Phoenix,Secure,43,88,1
+2025-06-07,Phoenix,Secure,52,33,1
+2025-06-08,Phoenix,Secure,37,55,1
+2025-06-09,Phoenix,Secure,39,84,1
+2025-06-10,Phoenix,Secure,56,66,1
+2025-06-11,Phoenix,Secure,69,100,1
+2025-06-12,Phoenix,Secure,59,83,1
+2025-06-13,Phoenix,Secure,54,59,1
+2025-06-14,Phoenix,Secure,50,38,1
+2025-06-15,Phoenix,Secure,42,35,1
+2025-06-16,Phoenix,Secure,46,62,1
+2025-06-17,Phoenix,Secure,43,53,1
+2025-06-18,Phoenix,Secure,67,93,1
+2025-06-19,Phoenix,Secure,45,49,1
+2025-05-23,Phoenix,Signal,77,67,0
+2025-05-24,Phoenix,Signal,93,50,0
+2025-05-25,Phoenix,Signal,64,41,0
+2025-05-26,Phoenix,Signal,83,41,0
+2025-05-27,Phoenix,Signal,58,67,0
+2025-05-28,Phoenix,Signal,71,75,0
+2025-05-29,Phoenix,Signal,80,71,0
+2025-05-30,Phoenix,Signal,76,67,0
+2025-05-31,Phoenix,Signal,100,57,0
+2025-06-01,Phoenix,Signal,66,53,0
+2025-06-02,Phoenix,Signal,77,57,0
+2025-06-03,Phoenix,Signal,64,88,0
+2025-06-04,Phoenix,Signal,55,73,0
+2025-06-05,Phoenix,Signal,79,63,0
+2025-06-06,Phoenix,Signal,64,82,1
+2025-06-07,Phoenix,Signal,77,31,1
+2025-06-08,Phoenix,Signal,86,52,1
+2025-06-09,Phoenix,Signal,62,79,1
+2025-06-10,Phoenix,Signal,50,62,1
+2025-06-11,Phoenix,Signal,81,94,1
+2025-06-12,Phoenix,Signal,89,78,1
+2025-06-13,Phoenix,Signal,82,55,1
+2025-06-14,Phoenix,Signal,64,36,1
+2025-06-15,Phoenix,Signal,53,33,1
+2025-06-16,Phoenix,Signal,86,58,1
+2025-06-17,Phoenix,Signal,75,50,1
+2025-06-18,Phoenix,Signal,94,88,1
+2025-06-19,Phoenix,Signal,76,46,1
+2025-05-23,Phoenix,delete,83,34,0
+2025-05-24,Phoenix,delete,83,26,0
+2025-05-25,Phoenix,delete,79,21,0
+2025-05-26,Phoenix,delete,88,21,0
+2025-05-27,Phoenix,delete,79,34,0
+2025-05-28,Phoenix,delete,85,38,0
+2025-05-29,Phoenix,delete,76,36,0
+2025-05-30,Phoenix,delete,88,34,0
+2025-05-31,Phoenix,delete,64,28,0
+2025-06-01,Phoenix,delete,77,27,0
+2025-06-02,Phoenix,delete,80,29,0
+2025-06-03,Phoenix,delete,81,45,0
+2025-06-04,Phoenix,delete,100,37,0
+2025-06-05,Phoenix,delete,85,32,0
+2025-06-06,Phoenix,delete,82,41,1
+2025-06-07,Phoenix,delete,87,16,1
+2025-06-08,Phoenix,delete,89,26,1
+2025-06-09,Phoenix,delete,83,40,1
+2025-06-10,Phoenix,delete,89,31,1
+2025-06-11,Phoenix,delete,88,48,1
+2025-06-12,Phoenix,delete,90,40,1
+2025-06-13,Phoenix,delete,95,28,1
+2025-06-14,Phoenix,delete,73,18,1
+2025-06-15,Phoenix,delete,71,17,1
+2025-06-16,Phoenix,delete,91,29,1
+2025-06-17,Phoenix,delete,70,25,1
+2025-06-18,Phoenix,delete,93,44,1
+2025-06-19,Phoenix,delete,75,23,1
+2025-05-23,Phoenix,delete Facebook,0,71,0
+2025-05-24,Phoenix,delete Facebook,0,54,0
+2025-05-25,Phoenix,delete Facebook,0,44,0
+2025-05-26,Phoenix,delete Facebook,0,44,0
+2025-05-27,Phoenix,delete Facebook,0,71,0
+2025-05-28,Phoenix,delete Facebook,0,80,0
+2025-05-29,Phoenix,delete Facebook,0,76,0
+2025-05-30,Phoenix,delete Facebook,0,71,0
+2025-05-31,Phoenix,delete Facebook,0,60,0
+2025-06-01,Phoenix,delete Facebook,0,57,0
+2025-06-02,Phoenix,delete Facebook,0,61,0
+2025-06-03,Phoenix,delete Facebook,0,93,0
+2025-06-04,Phoenix,delete Facebook,0,78,0
+2025-06-05,Phoenix,delete Facebook,19,67,0
+2025-06-06,Phoenix,delete Facebook,0,88,1
+2025-06-07,Phoenix,delete Facebook,0,33,1
+2025-06-08,Phoenix,delete Facebook,0,55,1
+2025-06-09,Phoenix,delete Facebook,0,84,1
+2025-06-10,Phoenix,delete Facebook,0,66,1
+2025-06-11,Phoenix,delete Facebook,0,100,1
+2025-06-12,Phoenix,delete Facebook,0,83,1
+2025-06-13,Phoenix,delete Facebook,0,59,1
+2025-06-14,Phoenix,delete Facebook,0,38,1
+2025-06-15,Phoenix,delete Facebook,0,35,1
+2025-06-16,Phoenix,delete Facebook,0,62,1
+2025-06-17,Phoenix,delete Facebook,0,53,1
+2025-06-18,Phoenix,delete Facebook,0,93,1
+2025-06-19,Phoenix,delete Facebook,0,49,1
+2025-05-23,Phoenix,delete Instagram,0,71,0
+2025-05-24,Phoenix,delete Instagram,0,54,0
+2025-05-25,Phoenix,delete Instagram,0,44,0
+2025-05-26,Phoenix,delete Instagram,0,44,0
+2025-05-27,Phoenix,delete Instagram,0,71,0
+2025-05-28,Phoenix,delete Instagram,0,80,0
+2025-05-29,Phoenix,delete Instagram,0,76,0
+2025-05-30,Phoenix,delete Instagram,0,71,0
+2025-05-31,Phoenix,delete Instagram,0,60,0
+2025-06-01,Phoenix,delete Instagram,0,57,0
+2025-06-02,Phoenix,delete Instagram,0,61,0
+2025-06-03,Phoenix,delete Instagram,0,93,0
+2025-06-04,Phoenix,delete Instagram,0,78,0
+2025-06-05,Phoenix,delete Instagram,0,67,0
+2025-06-06,Phoenix,delete Instagram,0,88,1
+2025-06-07,Phoenix,delete Instagram,0,33,1
+2025-06-08,Phoenix,delete Instagram,0,55,1
+2025-06-09,Phoenix,delete Instagram,0,84,1
+2025-06-10,Phoenix,delete Instagram,0,66,1
+2025-06-11,Phoenix,delete Instagram,0,100,1
+2025-06-12,Phoenix,delete Instagram,0,83,1
+2025-06-13,Phoenix,delete Instagram,0,59,1
+2025-06-14,Phoenix,delete Instagram,0,38,1
+2025-06-15,Phoenix,delete Instagram,20,35,1
+2025-06-16,Phoenix,delete Instagram,0,62,1
+2025-06-17,Phoenix,delete Instagram,0,53,1
+2025-06-18,Phoenix,delete Instagram,0,93,1
+2025-06-19,Phoenix,delete Instagram,0,49,1
+2025-05-23,Phoenix,delete account,55,71,0
+2025-05-24,Phoenix,delete account,30,54,0
+2025-05-25,Phoenix,delete account,41,44,0
+2025-05-26,Phoenix,delete account,32,44,0
+2025-05-27,Phoenix,delete account,0,71,0
+2025-05-28,Phoenix,delete account,0,80,0
+2025-05-29,Phoenix,delete account,33,76,0
+2025-05-30,Phoenix,delete account,31,71,0
+2025-05-31,Phoenix,delete account,27,60,0
+2025-06-01,Phoenix,delete account,37,57,0
+2025-06-02,Phoenix,delete account,31,61,0
+2025-06-03,Phoenix,delete account,0,93,0
+2025-06-04,Phoenix,delete account,46,78,0
+2025-06-05,Phoenix,delete account,39,67,0
+2025-06-06,Phoenix,delete account,35,88,1
+2025-06-07,Phoenix,delete account,0,33,1
+2025-06-08,Phoenix,delete account,37,55,1
+2025-06-09,Phoenix,delete account,38,84,1
+2025-06-10,Phoenix,delete account,28,66,1
+2025-06-11,Phoenix,delete account,20,100,1
+2025-06-12,Phoenix,delete account,0,83,1
+2025-06-13,Phoenix,delete account,41,59,1
+2025-06-14,Phoenix,delete account,40,38,1
+2025-06-15,Phoenix,delete account,0,35,1
+2025-06-16,Phoenix,delete account,36,62,1
+2025-06-17,Phoenix,delete account,25,53,1
+2025-06-18,Phoenix,delete account,22,93,1
+2025-06-19,Phoenix,delete account,23,49,1
+2025-05-23,Phoenix,delete app,0,71,0
+2025-05-24,Phoenix,delete app,0,54,0
+2025-05-25,Phoenix,delete app,21,44,0
+2025-05-26,Phoenix,delete app,0,44,0
+2025-05-27,Phoenix,delete app,0,71,0
+2025-05-28,Phoenix,delete app,0,80,0
+2025-05-29,Phoenix,delete app,0,76,0
+2025-05-30,Phoenix,delete app,0,71,0
+2025-05-31,Phoenix,delete app,0,60,0
+2025-06-01,Phoenix,delete app,0,57,0
+2025-06-02,Phoenix,delete app,0,61,0
+2025-06-03,Phoenix,delete app,0,93,0
+2025-06-04,Phoenix,delete app,0,78,0
+2025-06-05,Phoenix,delete app,0,67,0
+2025-06-06,Phoenix,delete app,0,88,1
+2025-06-07,Phoenix,delete app,0,33,1
+2025-06-08,Phoenix,delete app,27,55,1
+2025-06-09,Phoenix,delete app,0,84,1
+2025-06-10,Phoenix,delete app,0,66,1
+2025-06-11,Phoenix,delete app,0,100,1
+2025-06-12,Phoenix,delete app,0,83,1
+2025-06-13,Phoenix,delete app,0,59,1
+2025-06-14,Phoenix,delete app,0,38,1
+2025-06-15,Phoenix,delete app,0,35,1
+2025-06-16,Phoenix,delete app,0,62,1
+2025-06-17,Phoenix,delete app,0,53,1
+2025-06-18,Phoenix,delete app,24,93,1
+2025-06-19,Phoenix,delete app,0,49,1
+2025-05-23,Phoenix,delete instagram account,0,71,0
+2025-05-24,Phoenix,delete instagram account,0,54,0
+2025-05-25,Phoenix,delete instagram account,0,44,0
+2025-05-26,Phoenix,delete instagram account,0,44,0
+2025-05-27,Phoenix,delete instagram account,0,71,0
+2025-05-28,Phoenix,delete instagram account,0,80,0
+2025-05-29,Phoenix,delete instagram account,0,76,0
+2025-05-30,Phoenix,delete instagram account,0,71,0
+2025-05-31,Phoenix,delete instagram account,0,60,0
+2025-06-01,Phoenix,delete instagram account,0,57,0
+2025-06-02,Phoenix,delete instagram account,0,61,0
+2025-06-03,Phoenix,delete instagram account,0,93,0
+2025-06-04,Phoenix,delete instagram account,0,78,0
+2025-06-05,Phoenix,delete instagram account,0,67,0
+2025-06-06,Phoenix,delete instagram account,0,88,1
+2025-06-07,Phoenix,delete instagram account,0,33,1
+2025-06-08,Phoenix,delete instagram account,0,55,1
+2025-06-09,Phoenix,delete instagram account,0,84,1
+2025-06-10,Phoenix,delete instagram account,0,66,1
+2025-06-11,Phoenix,delete instagram account,0,100,1
+2025-06-12,Phoenix,delete instagram account,0,83,1
+2025-06-13,Phoenix,delete instagram account,0,59,1
+2025-06-14,Phoenix,delete instagram account,0,38,1
+2025-06-15,Phoenix,delete instagram account,0,35,1
+2025-06-16,Phoenix,delete instagram account,0,62,1
+2025-06-17,Phoenix,delete instagram account,0,53,1
+2025-06-18,Phoenix,delete instagram account,0,93,1
+2025-06-19,Phoenix,delete instagram account,0,49,1
+2025-05-23,Phoenix,delete messages,0,71,0
+2025-05-24,Phoenix,delete messages,0,54,0
+2025-05-25,Phoenix,delete messages,0,44,0
+2025-05-26,Phoenix,delete messages,0,44,0
+2025-05-27,Phoenix,delete messages,0,71,0
+2025-05-28,Phoenix,delete messages,0,80,0
+2025-05-29,Phoenix,delete messages,0,76,0
+2025-05-30,Phoenix,delete messages,0,71,0
+2025-05-31,Phoenix,delete messages,0,60,0
+2025-06-01,Phoenix,delete messages,0,57,0
+2025-06-02,Phoenix,delete messages,0,61,0
+2025-06-03,Phoenix,delete messages,0,93,0
+2025-06-04,Phoenix,delete messages,0,78,0
+2025-06-05,Phoenix,delete messages,0,67,0
+2025-06-06,Phoenix,delete messages,0,88,1
+2025-06-07,Phoenix,delete messages,0,33,1
+2025-06-08,Phoenix,delete messages,0,55,1
+2025-06-09,Phoenix,delete messages,0,84,1
+2025-06-10,Phoenix,delete messages,0,66,1
+2025-06-11,Phoenix,delete messages,0,100,1
+2025-06-12,Phoenix,delete messages,0,83,1
+2025-06-13,Phoenix,delete messages,0,59,1
+2025-06-14,Phoenix,delete messages,0,38,1
+2025-06-15,Phoenix,delete messages,0,35,1
+2025-06-16,Phoenix,delete messages,0,62,1
+2025-06-17,Phoenix,delete messages,0,53,1
+2025-06-18,Phoenix,delete messages,0,93,1
+2025-06-19,Phoenix,delete messages,0,49,1
+2025-05-23,Phoenix,erase,21,71,0
+2025-05-24,Phoenix,erase,0,54,0
+2025-05-25,Phoenix,erase,0,44,0
+2025-05-26,Phoenix,erase,27,44,0
+2025-05-27,Phoenix,erase,23,71,0
+2025-05-28,Phoenix,erase,0,80,0
+2025-05-29,Phoenix,erase,0,76,0
+2025-05-30,Phoenix,erase,22,71,0
+2025-05-31,Phoenix,erase,0,60,0
+2025-06-01,Phoenix,erase,0,57,0
+2025-06-02,Phoenix,erase,0,61,0
+2025-06-03,Phoenix,erase,0,93,0
+2025-06-04,Phoenix,erase,0,78,0
+2025-06-05,Phoenix,erase,23,67,0
+2025-06-06,Phoenix,erase,0,88,1
+2025-06-07,Phoenix,erase,0,33,1
+2025-06-08,Phoenix,erase,21,55,1
+2025-06-09,Phoenix,erase,0,84,1
+2025-06-10,Phoenix,erase,23,66,1
+2025-06-11,Phoenix,erase,22,100,1
+2025-06-12,Phoenix,erase,19,83,1
+2025-06-13,Phoenix,erase,0,59,1
+2025-06-14,Phoenix,erase,0,38,1
+2025-06-15,Phoenix,erase,26,35,1
+2025-06-16,Phoenix,erase,0,62,1
+2025-06-17,Phoenix,erase,18,53,1
+2025-06-18,Phoenix,erase,0,93,1
+2025-06-19,Phoenix,erase,0,49,1
+2025-05-23,Phoenix,privacy,34,71,0
+2025-05-24,Phoenix,privacy,29,54,0
+2025-05-25,Phoenix,privacy,37,44,0
+2025-05-26,Phoenix,privacy,53,44,0
+2025-05-27,Phoenix,privacy,36,71,0
+2025-05-28,Phoenix,privacy,28,80,0
+2025-05-29,Phoenix,privacy,35,76,0
+2025-05-30,Phoenix,privacy,31,71,0
+2025-05-31,Phoenix,privacy,39,60,0
+2025-06-01,Phoenix,privacy,34,57,0
+2025-06-02,Phoenix,privacy,27,61,0
+2025-06-03,Phoenix,privacy,40,93,0
+2025-06-04,Phoenix,privacy,33,78,0
+2025-06-05,Phoenix,privacy,57,67,0
+2025-06-06,Phoenix,privacy,44,88,1
+2025-06-07,Phoenix,privacy,42,33,1
+2025-06-08,Phoenix,privacy,36,55,1
+2025-06-09,Phoenix,privacy,34,84,1
+2025-06-10,Phoenix,privacy,42,66,1
+2025-06-11,Phoenix,privacy,59,100,1
+2025-06-12,Phoenix,privacy,44,83,1
+2025-06-13,Phoenix,privacy,57,59,1
+2025-06-14,Phoenix,privacy,47,38,1
+2025-06-15,Phoenix,privacy,38,35,1
+2025-06-16,Phoenix,privacy,35,62,1
+2025-06-17,Phoenix,privacy,43,53,1
+2025-06-18,Phoenix,privacy,32,93,1
+2025-06-19,Phoenix,privacy,32,49,1
+2025-05-23,Phoenix,remove account,20,71,0
+2025-05-24,Phoenix,remove account,0,54,0
+2025-05-25,Phoenix,remove account,0,44,0
+2025-05-26,Phoenix,remove account,0,44,0
+2025-05-27,Phoenix,remove account,0,71,0
+2025-05-28,Phoenix,remove account,0,80,0
+2025-05-29,Phoenix,remove account,0,76,0
+2025-05-30,Phoenix,remove account,0,71,0
+2025-05-31,Phoenix,remove account,0,60,0
+2025-06-01,Phoenix,remove account,0,57,0
+2025-06-02,Phoenix,remove account,0,61,0
+2025-06-03,Phoenix,remove account,0,93,0
+2025-06-04,Phoenix,remove account,0,78,0
+2025-06-05,Phoenix,remove account,0,67,0
+2025-06-06,Phoenix,remove account,0,88,1
+2025-06-07,Phoenix,remove account,0,33,1
+2025-06-08,Phoenix,remove account,0,55,1
+2025-06-09,Phoenix,remove account,0,84,1
+2025-06-10,Phoenix,remove account,0,66,1
+2025-06-11,Phoenix,remove account,0,100,1
+2025-06-12,Phoenix,remove account,0,83,1
+2025-06-13,Phoenix,remove account,0,59,1
+2025-06-14,Phoenix,remove account,0,38,1
+2025-06-15,Phoenix,remove account,0,35,1
+2025-06-16,Phoenix,remove account,0,62,1
+2025-06-17,Phoenix,remove account,0,53,1
+2025-06-18,Phoenix,remove account,0,93,1
+2025-06-19,Phoenix,remove account,0,49,1
+2025-05-23,Phoenix,security,82,14,0
+2025-05-24,Phoenix,security,66,11,0
+2025-05-25,Phoenix,security,57,9,0
+2025-05-26,Phoenix,security,55,9,0
+2025-05-27,Phoenix,security,81,14,0
+2025-05-28,Phoenix,security,85,16,0
+2025-05-29,Phoenix,security,87,15,0
+2025-05-30,Phoenix,security,75,14,0
+2025-05-31,Phoenix,security,64,12,0
+2025-06-01,Phoenix,security,60,11,0
+2025-06-02,Phoenix,security,78,12,0
+2025-06-03,Phoenix,security,92,18,0
+2025-06-04,Phoenix,security,88,15,0
+2025-06-05,Phoenix,security,86,13,0
+2025-06-06,Phoenix,security,78,17,1
+2025-06-07,Phoenix,security,71,7,1
+2025-06-08,Phoenix,security,65,11,1
+2025-06-09,Phoenix,security,90,17,1
+2025-06-10,Phoenix,security,89,13,1
+2025-06-11,Phoenix,security,89,20,1
+2025-06-12,Phoenix,security,86,16,1
+2025-06-13,Phoenix,security,81,12,1
+2025-06-14,Phoenix,security,64,8,1
+2025-06-15,Phoenix,security,58,7,1
+2025-06-16,Phoenix,security,91,12,1
+2025-06-17,Phoenix,security,100,10,1
+2025-06-18,Phoenix,security,97,18,1
+2025-06-19,Phoenix,security,83,10,1
+2025-05-23,Phoenix,vpn,41,71,0
+2025-05-24,Phoenix,vpn,31,54,0
+2025-05-25,Phoenix,vpn,39,44,0
+2025-05-26,Phoenix,vpn,37,44,0
+2025-05-27,Phoenix,vpn,28,71,0
+2025-05-28,Phoenix,vpn,54,80,0
+2025-05-29,Phoenix,vpn,35,76,0
+2025-05-30,Phoenix,vpn,57,71,0
+2025-05-31,Phoenix,vpn,26,60,0
+2025-06-01,Phoenix,vpn,30,57,0
+2025-06-02,Phoenix,vpn,44,61,0
+2025-06-03,Phoenix,vpn,37,93,0
+2025-06-04,Phoenix,vpn,40,78,0
+2025-06-05,Phoenix,vpn,51,67,0
+2025-06-06,Phoenix,vpn,31,88,1
+2025-06-07,Phoenix,vpn,53,33,1
+2025-06-08,Phoenix,vpn,65,55,1
+2025-06-09,Phoenix,vpn,43,84,1
+2025-06-10,Phoenix,vpn,50,66,1
+2025-06-11,Phoenix,vpn,36,100,1
+2025-06-12,Phoenix,vpn,36,83,1
+2025-06-13,Phoenix,vpn,56,59,1
+2025-06-14,Phoenix,vpn,37,38,1
+2025-06-15,Phoenix,vpn,42,35,1
+2025-06-16,Phoenix,vpn,33,62,1
+2025-06-17,Phoenix,vpn,51,53,1
+2025-06-18,Phoenix,vpn,41,93,1
+2025-06-19,Phoenix,vpn,44,49,1
